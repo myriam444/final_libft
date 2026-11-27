@@ -20,7 +20,7 @@ char	*ft_strdup(const char *str)
 
 	i = 0;
 	length = ft_strlen(str);
-	dest = malloc((length * sizeof(const char)) + 1);
+	dest = malloc((length * sizeof(char)) + 1);
 	if (!dest)
 		return (NULL);
 	while (str[i])

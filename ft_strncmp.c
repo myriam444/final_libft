@@ -16,16 +16,16 @@ int	ft_strncmp(const char *str1, const char *str2, size_t length)
 {
 	size_t	i;
 
-	if (!str1 || !str2)
-		return (0);
 	if (length == 0)
 		return (0);
 	i = 0;
-	while (i < length && (str1[i] || str2[i]))
+	while (i < length && str1[i] && str2[i])
 	{
 		if ((unsigned char)str1[i] != (unsigned char)str2[i])
 			return (((unsigned char)str1[i] - (unsigned char)str2[i]));
 		i++;
 	}
+	if(i < length)
+		return((unsigned char)str1[i] - (unsigned char)str2[i]);
 	return (0);
 }

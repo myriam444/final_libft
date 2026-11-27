@@ -12,19 +12,15 @@
 
 #include "libft.h"
 
-void	*ft_memchr(const void *memoryBlock, int c, size_t size)
+void	*ft_memchr(const void *s, int c, size_t size)
 {
 	size_t	i;
 
 	i = 0;
-	if (!memoryBlock)
-		return (NULL);
-	if (size == 0)
-		return (NULL);
 	while (i < size)
 	{
-		if (((unsigned char *)memoryBlock)[i] == (unsigned char)c)
-			return (&((char *)memoryBlock)[i]);
+		if (((const unsigned char *)s)[i] == (unsigned char)c)
+			return ((void *)&((const unsigned char *)s)[i]);
 		i++;
 	}
 	return (NULL);

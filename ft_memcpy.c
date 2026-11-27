@@ -17,11 +17,11 @@ void	*ft_memcpy(void *dest, const void *source, size_t size)
 	size_t	i;
 
 	i = 0;
-	while (i < size
-		&& ((unsigned char *)dest)[i] != ((unsigned char *)source)[i])
+	while (i < size)
 	{
 		((unsigned char *)dest)[i] = ((unsigned char *)source)[i];
 		i++;
 	}
 	return (dest);
 }
+

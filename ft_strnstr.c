@@ -25,12 +25,11 @@ char	*ft_strnstr(const char *str1, const char *str2, size_t length)
 	while (str1[i] && i < length)
 	{
 		j = 0;
-		while (str1[i + j] == str2[j] && i + j < length)
-		{
-			if (str2[j + 1] == '\0')
-				return ((char *)&str1[i]);
+		while (str1[i + j] == str2[j] && i + j < length) 
+			&&(str2[j + 1] == '\0')
 			j++;
-		}
+		if(!str2[j])
+			return ((char *)&str1[i]);
 		i++;
 	}
 	return (NULL);

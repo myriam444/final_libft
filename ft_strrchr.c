@@ -17,8 +17,6 @@ char	*ft_strrchr(const char *str, int c)
 	int	i;
 	int	size;
 
-	if (!str)
-		return (NULL);
 	size = ft_strlen(str);
 	i = size;
 	while (i >= 0)

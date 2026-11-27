@@ -9,7 +9,7 @@
 /*   Updated: 2026/11/20 09:18:30 by myrhamza         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
+/*remplit count octets dans ptr par value*/
 #include "libft.h"
 
 void	*ft_memset(void *ptr, int value, size_t count)

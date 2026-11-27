@@ -18,14 +18,14 @@ int	ft_memcmp(const void *ptr1, const void *ptr2, size_t size)
 	const unsigned char	*p1;
 	const unsigned char	*p2;
 
-	if (!ptr1 || !ptr2)
-		return (0);
-	if (size == 0)
-		return (0);
 	p1 = (const unsigned char *)ptr1;
 	p2 = (const unsigned char *)ptr2;
 	i = 0;
-	while (i < size - 1 && p1[i] == p2[i])
+	while (i < size)
+	{
+		if(p1[i] != p2[i])
+			return((int)(p1[i] - p2[i]));
 		i++;
-	return ((int)(p1[i] - p2[i]));
+	}
+	return (0);
 }

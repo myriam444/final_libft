@@ -18,12 +18,10 @@ char	*ft_strchr(const char *str, int c)
 	int	size;
 
 	i = 0;
-	if (!str)
-		return (NULL);
 	size = ft_strlen(str);
 	while (i <= size)
 	{
-		if (str[i] == (char)c)
+		if ((unsigned char)str[i] == (unsigned char)c)
 			return ((char *)&str[i]);
 		i++;
 	}
